@@ -1,0 +1,5 @@
+{
+  "name": "Auto Transformer Calculator",
+  "description": "A professional tool for calculating auto-transformer core specifications, winding turns, and wire gauges based on core dimensions and power requirements.",
+  "requestFramePermissions": []
+}
